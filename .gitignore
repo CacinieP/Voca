@@ -4,7 +4,8 @@
 findings.md
 progress.md
 task_plan.md
-docs/dev
+docs/dev/*
+!docs/dev/development-setup.md
 temp/
 
 # Desktop app build artifacts
